@@ -1,0 +1,21 @@
+# Datos: van en Google Drive, nunca en git (son fotos de personas)
+capturas/
+limpias/
+limpias_descartadas/
+dataset/
+export_roboflow/
+evidencia*/
+videos/
+*.zip
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+# Modelos y resultados
+runs/
+*.pt
+conteos*.csv
+# Python
+__pycache__/
+.venv/
